@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "tafsirs": {
+    "id": [
+      {
+        "key": "id_kemenag",
+        "name": "Tafsir Kemenag RI",
+        "author": "Kementerian Agama Republik Indonesia",
+        "lang_code": "id",
+        "langCode": "id",
+        "lang_name": "Bahasa Indonesia",
+        "langName": "Bahasa Indonesia",
+        "slug": "id-tafsir-kemenag"
+      },
+      {
+        "key": "id_ringkas_kemenag",
+        "name": "Tafsir Ringkas Kemenag",
+        "author": "Kementerian Agama RI",
+        "lang_code": "id",
+        "langCode": "id",
+        "lang_name": "Bahasa Indonesia",
+        "langName": "Bahasa Indonesia",
+        "slug": "id-tafsir-ringkas-kemenag"
+      },
+      {
+        "key": "id_jalalayn",
+        "name": "Tafsir Jalalayn",
+        "author": "Jalaluddin al-Mahalli & as-Suyuthi",
+        "lang_code": "id",
+        "langCode": "id",
+        "lang_name": "Bahasa Indonesia",
+        "langName": "Bahasa Indonesia",
+        "slug": "id-tafsir-jalalayn"
+      }
+    ],
+    "ar": [
+      {
+        "key": "ar_tafsir-ibn-kathir",
+        "name": "ابن كثير",
+        "author": "حافظ ابن كثير",
+        "lang_code": "ar",
+        "langCode": "ar",
+        "lang_name": "العربية",
+        "langName": "العربية",
+        "slug": "ar-tafsir-ibn-kathir"
+      },
+      {
+        "key": "ar_tafsir-muyassar",
+        "name": "التفسير الميسر",
+        "author": "نخبة من العلماء",
+        "lang_code": "ar",
+        "langCode": "ar",
+        "lang_name": "العربية",
+        "langName": "العربية",
+        "slug": "ar-tafsir-muyassar"
+      }
+    ],
+    "en": [
+      {
+        "key": "en_tafsir-ibn-kathir",
+        "name": "Tafsir Ibn Kathir",
+        "author": "Hafiz Ibn Kathir",
+        "lang_code": "en",
+        "langCode": "en",
+        "lang_name": "English",
+        "langName": "English",
+        "slug": "en-tafisr-ibn-kathir"
+      }
+    ],
+    "ur": [
+      {
+        "key": "ur_tafsir-ibn-kathir",
+        "name": "تفسیر ابن کثیر",
+        "author": "حافظ ابن کثیر",
+        "lang_code": "ur",
+        "langCode": "ur",
+        "lang_name": "اردو",
+        "langName": "اردو",
+        "slug": "tafseer-ibn-e-kaseer-urdu"
+      },
+      {
+        "key": "ur_tafsir-bayan-ul-quran",
+        "name": "تفسیر بیان القرآن",
+        "author": "اسرار احمد",
+        "lang_code": "ur",
+        "langCode": "ur",
+        "lang_name": "اردو",
+        "langName": "اردو",
+        "slug": "tafsir-bayan-ul-quran"
+      }
+    ]
+  }
+}

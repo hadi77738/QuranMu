@@ -1,57 +1,36 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-*.hprof
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
-
-# IntelliJ related
 *.iml
-*.ipr
-*.iws
-.idea/
+.gradle
+.kotlin
+.idea
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/app/build
+/peacedesign/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/keys
+*.jks
+*.keystore
+keystore.jks
+ktlint.jar
+*.hprof
+RANCANGAN_APLIKASI_QURAN_GABUNGAN.md
+UI_MODERNIZATION_PLAN.md
+/.github
+/fastlane
+/repo_assets
+/CONTRIBUTING.md
+/CONTRIBUTORS.md
+/FEATURES.md
+/inventory
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
 
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
-
-# Widget Preview related
-.widget_preview/
-
-# AI Internal Guides & Project Memory (Keep Local Only)
-AGENTS.md
-AI_MASTER_GUIDE.md
-AI_SETUP_GUIDE.md
-PROJECT_MEMORY.md
-.kotlin/
-android/.kotlin/

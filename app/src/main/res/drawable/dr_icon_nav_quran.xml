@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Open Holy Quran Mushaf pages with bookmark ribbon -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20.2,4.2 C17.8,3.4 14.8,3.8 12.5,5.2 C12.2,5.4 11.8,5.4 11.5,5.2 C9.2,3.8 6.2,3.4 3.8,4.2 C2.7,4.6 2,5.6 2,6.8 L2,17.8 C2,19.3 3.5,20.4 4.9,19.9 C7.1,19.2 9.7,19.5 11.7,20.7 C11.9,20.8 12.1,20.8 12.3,20.7 C14.3,19.5 16.9,19.2 19.1,19.9 C20.5,20.4 22,19.3 22,17.8 L22,6.8 C22,5.6 21.3,4.6 20.2,4.2 Z M11,18.5 C9.2,17.5 7,17.3 5,18 L5,6.5 C7,5.8 9.2,6 11,7 L11,18.5 Z M19,18 C17,17.3 14.8,17.5 13,18.5 L13,7 C14.8,6 17,5.8 19,6.5 L19,18 Z" />
+    <!-- Center bookmark ribbon -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M11,4 L13,4 L13,11.5 L12,10.5 L11,11.5 Z" />
+</vector>

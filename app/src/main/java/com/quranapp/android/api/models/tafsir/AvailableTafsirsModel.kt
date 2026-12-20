@@ -1,0 +1,9 @@
+package com.quranapp.android.api.models.tafsir
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class AvailableTafsirsModel(
+    val version: String = "1.0",
+    val tafsirs: Map<String, List<TafsirInfoModel>> = emptyMap()
+)
